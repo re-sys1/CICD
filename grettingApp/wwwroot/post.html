@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting App</title>
+</head>
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="nameInput" placeholder="Your name">
+
+    <button onclick="sendPost()">Send Post Greeting</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function sendPost() {
+
+            const name = document.getElementById("nameInput").value;
+            fetch("/greetpost", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+            },
+                body: JSON.stringify({
+                    name: name
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById("result").innerHTML =
+                        data.english + "<br>"
+                    + data.arabic + "<br>"
+                    + data.length
+                })
+        }
+    </script>
+
+</body>
+</html>

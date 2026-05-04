@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\vstudio\\grettingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|e:\\vstudio\\grettingapp\\grettingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|solutionrelative:grettingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|e:\\vstudio\\grettingapp\\grettingapp\\wwwroot\\post.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|solutionrelative:grettingapp\\wwwroot\\post.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|e:\\vstudio\\grettingapp\\grettingapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D993E46-D25B-8B06-EFF9-E43B4BD163A1}|grettingApp\\grettingApp.csproj|solutionrelative:grettingapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "post.html",
+              "DocumentMoniker": "E:\\vstudio\\grettingApp\\grettingApp\\wwwroot\\post.html",
+              "RelativeDocumentMoniker": "grettingApp\\wwwroot\\post.html",
+              "ToolTip": "E:\\vstudio\\grettingApp\\grettingApp\\wwwroot\\post.html",
+              "RelativeToolTip": "grettingApp\\wwwroot\\post.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-09T06:16:29.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\vstudio\\grettingApp\\grettingApp\\Program.cs",
+              "RelativeDocumentMoniker": "grettingApp\\Program.cs",
+              "ToolTip": "E:\\vstudio\\grettingApp\\grettingApp\\Program.cs",
+              "RelativeToolTip": "grettingApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T00:16:48.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\vstudio\\grettingApp\\grettingApp\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "grettingApp\\wwwroot\\index.html",
+              "ToolTip": "E:\\vstudio\\grettingApp\\grettingApp\\wwwroot\\index.html",
+              "RelativeToolTip": "grettingApp\\wwwroot\\index.html",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-09T00:06:12.784Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+wwwroot\index.html
+wwwroot\post.html
+E:\vstudio\grettingApp\grettingApp\wwwroot\post.html
+E:\vstudio\grettingApp\grettingApp\wwwroot\index.html
